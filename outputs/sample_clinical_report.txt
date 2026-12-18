@@ -1,0 +1,31 @@
+====================================================================
+       OFFICIAL GROUNDED ACR PATHOLOGY DIAGNOSTIC REPORT (V2)
+====================================================================
+Patient ID          : 14-11031
+Primary Diagnosis   : Mucinous Carcinoma (Malignant)
+Malignancy Prob.    : 95.66% | Subtype Confidence: 92.93%
+Nottingham Estimate : Nottingham Grade 3 (Poorly Differentiated)
+
+[1. QUANTITATIVE BIOPHYSICAL NUCLEAR CYTOMETRY (6-D)]
+  - Segmented Nuclei Count : 343.0 nuclei/tile
+  - Mean Nuclear Area      : 48.1 px^2 (SD: 29.8)
+  - Pleomorphism Index (P) : 0.621
+  - Mean Eccentricity      : 0.698
+  - Chromatin Optical Dens.: 0.604 OD
+
+[2. CROSS-PATIENT FAISS VISUAL ATLAS PRECEDENTS (P_query != P_match)]
+  - Peer #1: Slide SOB_M_MC-14-13418DE-200-007.png (Patient 14-13418DE) | True Subtype: Mucinous Carcinoma (MC) | Cosine Sim: 0.9902
+  - Peer #2: Slide SOB_M_MC-14-13413-200-007.png (Patient 14-13413) | True Subtype: Mucinous Carcinoma (MC) | Cosine Sim: 0.9897
+  - Peer #3: Slide SOB_M_MC-14-10147-200-022.png (Patient 14-10147) | True Subtype: Mucinous Carcinoma (MC) | Cosine Sim: 0.9894
+
+[3. WHO 5TH ED. KNOWLEDGE GRAPH & DIFFERENTIAL RULES]
+  - Guideline Reference    : WHO 5th Ed. Ch. 3 (Mucinous Carcinoma)
+  - Histological Pattern   : Clusters of uniform malignant cells floating in abundant extracellular mucin lakes
+  - [Standard WHO Concordance Check] Predicted subtype (Mucinous Carcinoma) aligns with cytological profile without borderline mimic conflict.
+    -> Mandatory Action: ER (+), PR (+), HER2 typically (-); synaptophysin if neuroendocrine
+
+[4. ACR BI-RADS ASSESSMENT & RECOMMENDED CLINICAL ACTION]
+  - Final Assessment       : BI-RADS 5 (Highly Suggestive of Malignancy)
+  - Recommended Action     : Immediate multidisciplinary oncologic planning + ER, PR, HER2, Ki-67 IHC panel.
+  - Recommended IHC Panel  : ER (+), PR (+), HER2 typically (-); synaptophysin if neuroendocrine
+====================================================================

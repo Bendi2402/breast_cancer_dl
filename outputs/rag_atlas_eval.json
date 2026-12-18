@@ -1,0 +1,13 @@
+{
+  "indexed_slides": 7909,
+  "embedding_dim": 288,
+  "atlas_size_mb": 8.69,
+  "faiss_query_ms": 0.413,
+  "numpy_linear_ms": 0.493,
+  "speedup_vs_numpy": 1.2,
+  "unseen_val_slides": 1621,
+  "cross_patient_binary_majority_acc": 92.47,
+  "cross_patient_binary_top3_acc": 95.87,
+  "cross_patient_8class_top3_concordance": 72.12,
+  "mean_top1_cosine_sim": 0.9723
+}
